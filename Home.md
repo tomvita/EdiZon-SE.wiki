@@ -28,7 +28,7 @@ Steps to export dump to PC app and import results back to EdiZon SE
 9. Copy "(titleID).bmk" to edizon directory on switch.
 10. Make sure the game is in the correct state where the pointer chain should be valid. Make sure that the correct search type is selected. 
 11. Launch EdiZon SE. Select a bookmark(bookmark selected is not important for this step). Press LZ+"+" to import "(titleID).bmk". Pointer chains from "(titleID).bmk" that can resolve into valid memory location will be added to bookmark for further testing and validation. 
-12. If nothing is added to bookmark or they didn't turn out to be good ones repeat step 6 to 11 with different "MaxDepth", "OffsetNum", "OffsetRange" until you found the good one/s. Quite often there may be more that one that is good through out your testing just pick any one or if you like keep them all. There may be some condition that some works and others don't but you haven't been there yet. 
+12. If nothing is added to bookmark or they didn't turn out to be good ones repeat step 6 to 11 with different "MaxDepth", "OffsetNum", "OffsetRange" until you found the good one/s. Quite often there may be more that one that is good through out your testing, just pick any one or if you like keep them all (There may be some condition that some works and others don't but you haven't been there yet). 
 
 Steps to create dmnt cheat code
 1. Perform testing and validation. When you are happy that you have found the good one proceed to next step.  
@@ -49,6 +49,13 @@ Steps to see, modify and add to bookmark memory location near the bookmark locat
 2. The grid shows content in Hex. The address of the selected cell is shown on the top and the value in "search type" is shown beside this. 
 3. Press "A" to edit value. 
 4. Press "+" to add address to bookmark. 
+
+Steps to delete unwanted bookmark. 
+1. Press "-" to mark a bookmark for deletion. 
+2. Press LZ+"-" to delete those mark for deletion and those with pointer chain that fail to resolve at the moment. Pressing LZ+"+" also will do this in addition to importing bookmark from file. 
+3. Bookmark marked for deletion will also be removed when the game is relaunched. 
+ 
+3. 
  
 
 
