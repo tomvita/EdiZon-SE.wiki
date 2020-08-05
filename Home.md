@@ -18,21 +18,21 @@ Interpreting the pointer chain search status display.
 
 Steps to export dump to PC app and import results back to EdiZon SE
 1. Select bookmark with target memory location. The game must be in the correct state where this memory location is valid. 
-2. Press LZ+Y to go into pointer search setting. Press LZ+Y again to dump the file. The cursor will stop blinking and the LED will flash for a short while. When the cursor starts to blink again the dump is done. The file created is named "(titleID).dmp(x)". x starts from 1 and increment from there(Plan to make use of multiple dump in future release, currently only one dump is used).
-3. Stop EdiZon SE (must do this for the dump to be accessible from PC). Copy (titleID).dmp(x) to PC. 
+2. Press LZ+Y to go into pointer search setting. Press LZ+Y again to dump the file. The cursor will stop blinking and the LED will flash for a short while. When the cursor starts to blink again the dump is done. The file created is named "(builtID).dmp(x)". x starts from 1 and increment from there(Plan to make use of multiple dump in future release, currently only one dump is used).
+3. Stop EdiZon SE (must do this for the dump to be accessible from PC). Copy (builtID).dmp(x) to PC. 
 4. Launch pointersearcher SE on PC (A fork from pointersearcher 0.4 with changes to enable importing and exporting to EdiZon SE). Click on the top left corner box underneath the word "Path". Pick the dump file to load. Click on "Read 1st Dump Data" box to import the dump. 
 5. Set the search parameters "MaxDepth", "OffsetNum", "OffsetRange". (The "TargetAddress" box has the memory location of the bookmark, this can be changed to another target as long as the state of the game is correct for this other target when making the dump, no need to make multiple dump to search for pointer chains what are valid at the same time for different targets.) 
 6. Click on "Reset and Search" box to start the pointer search based on "MaxDepth", "OffsetNum", "OffsetRange" and "TargetAddress". If you get "not found" you have to adjust "MaxDepth", "OffsetNum", "OffsetRange" and click on "Reset and Search" to try again. 
-7. "Book Mark File" box is prefilled with the dump file path. Edit this box to have the filename "(titleID).bmk". 
-8. Click "Export to EdiZon SE" box to create "(titleID).bmk". 
-9. Copy "(titleID).bmk" to edizon directory on switch.
+7. "Book Mark File" box is prefilled with the dump file path. Edit this box to have the filename "(builtID).bmk". 
+8. Click "Export to EdiZon SE" box to create "(builtID).bmk". 
+9. Copy "(builtID).bmk" to edizon directory on switch.
 10. Make sure the game is in the correct state where the pointer chain should be valid. Make sure that the correct search type is selected. 
-11. Launch EdiZon SE. Select a bookmark(bookmark selected is not important for this step). Press LZ+"+" to import "(titleID).bmk". Pointer chains from "(titleID).bmk" that can resolve into valid memory location will be added to bookmark for further testing and validation. 
+11. Launch EdiZon SE. Select a bookmark(bookmark selected is not important for this step). Press LZ+"+" to import "(builtID).bmk". Pointer chains from "(builtID).bmk" that can resolve into valid memory location will be added to bookmark for further testing and validation. 
 12. If nothing is added to bookmark or they didn't turn out to be good ones repeat step 6 to 11 with different "MaxDepth", "OffsetNum", "OffsetRange" until you found the good one/s. Quite often there may be more that one that is good through out your testing, just pick any one or if you like keep them all (There may be some condition that some works and others don't but you haven't been there yet). 
 
 Steps to create dmnt cheat code
 1. Perform testing and validation. When you are happy that you have found the good one proceed to next step.  
-2. Select bookmark. Press Y to add bookmark to dmnt cheat code list. Code is appended to "(titleID).txt" in AMS content directory and edizon directory. The file in edizon directory is just for human reading, dmnt only cares about the one in AMS content directory.  
+2. Select bookmark. Press Y to add bookmark to dmnt cheat code list. Code is appended to "(builtID).txt" in AMS content directory and edizon directory. The file in edizon directory is just for human reading, dmnt only cares about the one in AMS content directory.  
 3. You will only see the updates when you relaunch the game. (or if you use my hacked dmnt, when you relaunch edizon). 
 
 Steps to make dmnt reload cheat code file without relaunching the game
@@ -54,6 +54,17 @@ Steps to delete unwanted bookmark.
 1. Press "-" to mark a bookmark for deletion. 
 2. Press LZ+"-" to delete those mark for deletion and those with pointer chain that fail to resolve at the moment. Pressing LZ+"+" also will do this in addition to importing bookmark from file. 
 3. Bookmark marked for deletion will also be removed when the game is relaunched. 
+
+Steps to re base cheat code made for previous build of a game
+1. Some pointer chain only need the first offset to be adjusted. The following steps only works for cheats that only need this adjustment to work. 
+2. Add the code in "(builtID).txt" and place it in the AMS content directory. 
+3. Select this cheat code that does not work for this build in EdiZon SE. Press "+" to add to bookmark.
+4. Confirm that you want to try to re base this code.
+5. Pointer chains with first offset adjusted that can resolve into valid memory address will be added to bookmark. 
+6. Test and validate these bookmark entry. Delete those that does not work.
+7. Select good bookmark entry and pressing "Y" to add adjusted code back to the dmnt cheat code file. The value written by this code will be the current value at the targeted memory location. 
+8. You have to edit "(builtID).txt" file to remove unwanted cheats manually. 
+ 
  
  
 
