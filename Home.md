@@ -55,7 +55,6 @@ Steps to delete unwanted bookmark.
 2. Press LZ+"-" to delete those mark for deletion and those with pointer chain that fail to resolve at the moment. Pressing LZ+"+" also will do this in addition to importing bookmark from file. 
 3. Bookmark marked for deletion will also be removed when the game is relaunched. 
  
-3. 
  
 
 
