@@ -43,9 +43,12 @@ Steps to make EdiZon SE load faster
 3. Place the content of "0100000000001013.zip" from release 3.6.1 in AMS content directory("\atmosphere\contents"). 
 4. To reverse this change delete the directory "\atmosphere\contents\0100000000001013"
 
-Steps to see and modify memory location near the bookmark location 
+Steps to see, modify and add to bookmark memory location near the bookmark location 
 1. Press right stick down when a bookmark is selected. 
 2. The grid shows content in Hex. The address of the selected cell is shown on the top and the value in "search type" is show beside this. 
+3. Press "A" to edit value. 
+4. Press "+" to add address to bookmark. 
+ 
 
 
 
