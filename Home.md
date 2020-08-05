@@ -26,9 +26,27 @@ Steps to export dump to PC app and import results back to EdiZon SE
 7. "Book Mark File" box is prefilled with the dump file path. Edit this box to have the filename "(titleID).bmk". 
 8. Click "Export to EdiZon SE" box to create "(titleID).bmk". 
 9. Copy "(titleID).bmk" to edizon directory on switch.
-10. Make sure the game is in the correct state where the pointer chain should be valid. 
+10. Make sure the game is in the correct state where the pointer chain should be valid. Make sure that the correct search type is selected. 
 11. Launch EdiZon SE. Select a bookmark(bookmark selected is not important for this step). Press LZ+"+" to import "(titleID).bmk". Pointer chains from "(titleID).bmk" that can resolve into valid memory location will be added to bookmark for further testing and validation. 
 
+Steps to create dmnt cheat code
+1. Perform testing and validation. When you are happy that you have found the good one proceed to next step.  
+2. Select bookmark. Press Y to add bookmark to dmnt cheat code list. Code is appended to "(titleID).txt" in AMS content directory and edizon directory. The file in edizon directory is just for human reading, dmnt only cares about the one in AMS content directory.  
+3. You will only see the updates when you relaunch the game. (or if you use my hacked dmnt, when you relaunch edizon). 
+
+Steps to make dmnt reload cheat code file without relaunching the game
+1. Place the content of "010000000000000D.ZIP" from release 3.6.1 in AMS content directory("\atmosphere\contents"). 
+
+Steps to make EdiZon SE load faster
+1. This replaces myPage (The small circles on the top left corner with player profile icons).
+2. By doing this myPage is no longer accessible. Instead you get EdiZon SE. This save the time and effort consumed by launching hbmenu to launch EdiZon SE. 
+3. Place the content of "0100000000001013.zip" from release 3.6.1 in AMS content directory("\atmosphere\contents"). 
+4. To reverse this change delete the directory "\atmosphere\contents\0100000000001013"
+
+
+
+
+  
 
 
 
@@ -37,5 +55,4 @@ Steps to export dump to PC app and import results back to EdiZon SE
 
 
 
-what right stick down and left stick down do. Right stick down relates to memory edit and Left stick down relates to pointer search. Just try it to figure it out. New key combo ZL+Y to get into pointer search setup when bookmark . 
 
