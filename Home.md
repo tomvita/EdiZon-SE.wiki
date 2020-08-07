@@ -37,7 +37,7 @@ Steps to create dmnt cheat code
 
 Steps to make dmnt reload cheat code file without relaunching the game
 1. Place the content of "010000000000000D.ZIP" from release 3.6.1 in AMS content directory("\atmosphere\contents"). 
-2. Launch EdiZon to see the change. 
+2. Launch EdiZon to load cheat code file. 
 
 Steps to make EdiZon SE load faster
 1. This replaces myPage (The small circles on the top left corner with player profile icons).
