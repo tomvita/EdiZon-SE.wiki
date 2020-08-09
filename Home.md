@@ -39,7 +39,7 @@ Steps to make dmnt reload cheat code file without relaunching the game
 1. Place the content of "010000000000000D.ZIP" from release 3.6.1 in AMS content directory("\atmosphere\contents"). This is a hacked version of dmnt release 13.0. will only work with atmosphere release 13.0. 
 2. Reboot switch to reload dmnt.
 3. Every time you launch EdiZon or any homebrew app that calls ForceOpenCheatProcess() will now save toggle, load cheat code file, load toggle.
-4. This also means the config line dmnt_always_save_cheat_toggles = u8!0x1 is forced, won't matter if it is set to 0x0 in the file.  
+4. This also means the config line dmnt_always_save_cheat_toggles = u8!0x1 is kind of forced, won't matter if it is set to 0x0 in the setting file, if any homebrew called ForceOpenCheatProcess() a toggle file will be created.  
 
 Steps to make EdiZon SE load faster
 1. This replaces myPage (The small circles on the top left corner with player profile icons).
