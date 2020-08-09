@@ -67,6 +67,12 @@ Steps to re base cheat code made for previous build of a game
 6. Test and validate these bookmark entry. Delete those that does not work.
 7. Select good bookmark entry and pressing "Y" to add adjusted code back to the dmnt cheat code file. The value written by this code will be the current value at the targeted memory location. 
 8. You have to edit "(builtID).txt" file to remove unwanted cheats manually. 
+
+Steps to do a unknown value search
+1. To create a full dump of the memory region of interest use one of these search mode for the first search "SAME" "DIFF" "++" "--".
+2. Alternatively use range mode "A..B" if you are able to guess what range this unknown value falls into.
+3. Subsequent search use one of these search mode to continue "SAME" "DIFF" "++" "--" "A..B" until you have narrow down the list enough for exploration. (currently "!=", ">", "<" does not save the value so you must go back t step 2 after one of these search are performed) 
+
  
  
  
