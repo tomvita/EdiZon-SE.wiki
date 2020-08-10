@@ -58,11 +58,11 @@ Steps to delete unwanted bookmark.
 2. Press LZ+"-" to delete those mark for deletion and those with pointer chain that fail to resolve at the moment. Pressing LZ+"+" also will do this in addition to importing bookmark from file. 
 3. Bookmark marked for deletion will also be removed when the game is relaunched. 
 
-Steps to re base cheat code made for previous build of a game
+Steps to rebase cheat code made for previous build of a game
 1. Some pointer chain only need the first offset to be adjusted. The following steps only works for cheats that only need this adjustment to work. 
 2. Add the code in "(builtID).txt" and place it in the AMS content directory. 
 3. Select this cheat code that does not work for this build in EdiZon SE. Press "+" to add to bookmark.
-4. Confirm that you want to try to re base this code.
+4. Confirm that you want to try to rebase this code.
 5. Pointer chains with first offset adjusted that can resolve into valid memory address will be added to bookmark. 
 6. Test and validate these bookmark entry. Delete those that does not work.
 7. Select good bookmark entry and pressing "Y" to add adjusted code back to the dmnt cheat code file. The value written by this code will be the current value at the targeted memory location. 
