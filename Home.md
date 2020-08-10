@@ -73,6 +73,12 @@ Steps to do a unknown value search
 2. Alternatively use range mode "A..B" if you are able to guess what range this unknown value falls into.
 3. Subsequent search use one of these search mode to continue "SAME" "DIFF" "++" "--" "A..B" until you have narrow down the list enough for exploration. (currently "!=", ">", "<" does not save the value so you must go back t step 2 after one of these search are performed) 
 
+Use EdiZon SE with Animal Crossing™: New Horizons
+1. The way game icon and game title is fetch have compatibility issue with ACNH. This is a work around for the time being.
+2. Put a file name noicon.txt in the edizon directory to disable game icon and title name from being processed. 
+3. When "/switch/EdiZon/noicon.txt" is present EdiZon SE will not display game icon and the title name. This will stop it from crashing when ACNH is running. 
+4. To go back to normal just delete noicon.txt
+
  
  
  
