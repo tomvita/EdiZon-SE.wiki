@@ -84,6 +84,16 @@ How to use EdiZon SE with game/application that has problem when dmnt is attache
 2. Jnoexs is one tool that many people like to use. This process also enables usage of Jnoexs without relaunching the game after dmnt has attached to the game process. Just detach one from the game process to use the other. 
 3. Download from https://github.com/tomvita/Atmosphere/releases/tag/v.0.13.0.1a or https://github.com/tomvita/Atmosphere/releases/tag/v0.14.1.1 depending on which version of atmosphere you are at and replace \atmosphere\contents\010000000000000D\exefs.nsp. This is a special version of dmnt which has a ForceCloseCheatProcess function to make it detach from game process. Reboot switch after replacing the file.
 4. With EdiZon SE 3.6.6 or later press LZ+B will toggle dmnt attachment to the game process. 
+
+A note about floating point
+1. Floating point implementation may have small difference in some value. It is small in value but big in search result. For example 0.3 is 0x3E99999A for this app and maybe 0x3E999998 for the game. 
+2. What you see on screen has a chance of being the rounded value of the memory value that has real significance in game.
+3. Further more the value may be counted down or up. There is a latency between display and search. 
+4. If "==" search don't get you the result you want try range search "A..B".
+ 
+ 
+
+
  
 
 
